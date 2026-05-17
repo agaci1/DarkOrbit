@@ -1,0 +1,10 @@
+<component name="ProjectRunConfigurationManager">
+  <configuration default="true" type="Application" factoryName="Application">
+    <option name="MAIN_CLASS_NAME" value="darkOrbit.Main" />
+    <module name="DarkOrbit" />
+    <option name="VM_PARAMETERS" value="--module-path &quot;$MAVEN_REPOSITORY$/org/openjfx/javafx-controls/21:$MAVEN_REPOSITORY$/org/openjfx/javafx-fxml/21:$MAVEN_REPOSITORY$/org/openjfx/javafx-graphics/21:$MAVEN_REPOSITORY$/org/openjfx/javafx-base/21:$MAVEN_REPOSITORY$/org/openjfx/javafx-media/21&quot; --add-modules javafx.controls,javafx.fxml,javafx.media --add-opens javafx.base/com.sun.javafx=ALL-UNNAMED --add-opens javafx.graphics/com.sun.javafx=ALL-UNNAMED" />
+    <method v="2">
+      <option name="Make" enabled="true" />
+    </method>
+  </configuration>
+</component>

@@ -1,0 +1,7 @@
+# IntelliJ → Run → Edit Configurations → your darkOrbit.Main → VM options
+# Paste as ONE line (or keep line breaks — IntelliJ accepts both):
+
+--module-path $MAVEN_REPOSITORY$/org/openjfx/javafx-controls/21:$MAVEN_REPOSITORY$/org/openjfx/javafx-fxml/21:$MAVEN_REPOSITORY$/org/openjfx/javafx-graphics/21:$MAVEN_REPOSITORY$/org/openjfx/javafx-base/21:$MAVEN_REPOSITORY$/org/openjfx/javafx-media/21
+--add-modules javafx.controls,javafx.fxml,javafx.media
+--add-opens javafx.base/com.sun.javafx=ALL-UNNAMED
+--add-opens javafx.graphics/com.sun.javafx=ALL-UNNAMED
